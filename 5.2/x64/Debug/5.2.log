@@ -1,0 +1,37 @@
+﻿  Exceptions.cpp
+  LinearEquation.cpp
+  main.cpp
+C:\Users\Kristina\Desktop\ооп\5.2\LinearEquation.h(9,35): warning C4290: спецификация исключений C++ игнорируется, кроме случая, когда указывается, что функция не является __declspec(nothrow)
+  (компиляция исходного файла "LinearEquation.cpp")
+  
+C:\Users\Kristina\Desktop\ооп\5.2\LinearEquation.h(11,35): warning C4290: спецификация исключений C++ игнорируется, кроме случая, когда указывается, что функция не является __declspec(nothrow)
+  (компиляция исходного файла "LinearEquation.cpp")
+  
+C:\Users\Kristina\Desktop\ооп\5.2\LinearEquation.h(13,35): warning C4290: спецификация исключений C++ игнорируется, кроме случая, когда указывается, что функция не является __declspec(nothrow)
+  (компиляция исходного файла "LinearEquation.cpp")
+  
+C:\Users\Kristina\Desktop\ооп\5.2\LinearEquation.h(15,35): warning C4290: спецификация исключений C++ игнорируется, кроме случая, когда указывается, что функция не является __declspec(nothrow)
+  (компиляция исходного файла "LinearEquation.cpp")
+  
+C:\Users\Kristina\Desktop\ооп\5.2\LinearEquation.cpp(9,17): warning C4297: Solve2: ожидается, что функция не будет выдавать исключения, но она это делает
+      C:\Users\Kristina\Desktop\ооп\5.2\LinearEquation.cpp(9,17):
+      для функции указан атрибут __declspec(nothrow), throw(), noexcept(true) или noexcept
+  
+C:\Users\Kristina\Desktop\ооп\5.2\LinearEquation.cpp(13,35): warning C4290: спецификация исключений C++ игнорируется, кроме случая, когда указывается, что функция не является __declspec(nothrow)
+C:\Users\Kristina\Desktop\ооп\5.2\LinearEquation.cpp(18,35): warning C4290: спецификация исключений C++ игнорируется, кроме случая, когда указывается, что функция не является __declspec(nothrow)
+C:\Users\Kristina\Desktop\ооп\5.2\LinearEquation.cpp(23,35): warning C4290: спецификация исключений C++ игнорируется, кроме случая, когда указывается, что функция не является __declspec(nothrow)
+C:\Users\Kristina\Desktop\ооп\5.2\LinearEquation.cpp(28,35): warning C4290: спецификация исключений C++ игнорируется, кроме случая, когда указывается, что функция не является __declspec(nothrow)
+C:\Users\Kristina\Desktop\ооп\5.2\LinearEquation.h(9,35): warning C4290: спецификация исключений C++ игнорируется, кроме случая, когда указывается, что функция не является __declspec(nothrow)
+  (компиляция исходного файла "main.cpp")
+  
+C:\Users\Kristina\Desktop\ооп\5.2\LinearEquation.h(11,35): warning C4290: спецификация исключений C++ игнорируется, кроме случая, когда указывается, что функция не является __declspec(nothrow)
+  (компиляция исходного файла "main.cpp")
+  
+C:\Users\Kristina\Desktop\ооп\5.2\LinearEquation.h(13,35): warning C4290: спецификация исключений C++ игнорируется, кроме случая, когда указывается, что функция не является __declspec(nothrow)
+  (компиляция исходного файла "main.cpp")
+  
+C:\Users\Kristina\Desktop\ооп\5.2\LinearEquation.h(15,35): warning C4290: спецификация исключений C++ игнорируется, кроме случая, когда указывается, что функция не является __declspec(nothrow)
+  (компиляция исходного файла "main.cpp")
+  
+  Создание кода...
+  5.2.vcxproj -> C:\Users\Kristina\Desktop\ооп\5.2\x64\Debug\5.2.exe
